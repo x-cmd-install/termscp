@@ -14,15 +14,15 @@ x install termscp
 
 ## Code insight
 
-Total: **50,852** lines of code across **218** files in the top 5 languages.
+Total: **51,162** lines of code across **218** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 36,279 | 1,519 | 3,338 | 179 |
+| Rust | 36,589 | 1,533 | 3,371 | 179 |
 | Json | 7,978 | 0 | 0 | 5 |
 | JavaScript | 5,125 | 49 | 326 | 10 |
 | Sh | 623 | 67 | 108 | 5 |
-| Toml | 578 | 14 | 34 | 19 |
+| Toml | 578 | 10 | 34 | 19 |
 
 ## OpenSSF Scorecard
 
@@ -42,42 +42,42 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.2.2` (2026-11-02)
-- **Last commit**: 2026-11-02
+- **Latest**: `v1.2.3` (2026-11-28)
+- **Last commit**: 2026-11-28
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 3,172 · **Forks**: 89 · **Open issues**: 268 · **Contributors**: 24
+- **Stars**: 3,173 · **Forks**: 89 · **Open issues**: 268 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 175 · **Open PRs**: 0 · **Closed issues**: 257 · **Open issues**: 11 · **Commits**: 1492
+- **Releases**: 46 · **Merged PRs**: 178 · **Open PRs**: 0 · **Closed issues**: 261 · **Open issues**: 7 · **Commits**: 1496
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 1 | 0 | 0 | 5 | 5 |
-| last60d | 2026-09-29 | 2 | 5 | 0 | 5 | 9 | 22 |
-| 90d | 2026-08-30 | 3 | 11 | 0 | 5 | 9 | 34 |
-| last180d | 2026-06-01 | 5 | 22 | 0 | 11 | 10 | 120 |
-| 360d | 2025-12-03 | 7 | 41 | 0 | 37 | 10 | 182 |
-| last720d | 2024-12-08 | 10 | 53 | 0 | 75 | 11 | 235 |
+| 30d | 2026-10-30 | 2 | 4 | 0 | 4 | 1 | 4 |
+| last60d | 2026-09-30 | 3 | 8 | 0 | 9 | 5 | 26 |
+| 90d | 2026-08-31 | 4 | 14 | 0 | 9 | 5 | 27 |
+| last180d | 2026-06-02 | 6 | 25 | 0 | 15 | 6 | 45 |
+| 360d | 2025-12-04 | 8 | 44 | 0 | 41 | 6 | 186 |
+| last720d | 2024-12-09 | 11 | 56 | 0 | 79 | 7 | 239 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [termscp-v1.2.2-aarch64-apple-darwin.tar.gz](https://github.com/veeso/termscp/releases/download/v1.2.2/termscp-v1.2.2-aarch64-apple-darwin.tar.gz) | 17.1 MiB | `native/darwin/arm64` |
-| [termscp-v1.2.2-aarch64-pc-windows-msvc.zip](https://github.com/veeso/termscp/releases/download/v1.2.2/termscp-v1.2.2-aarch64-pc-windows-msvc.zip) | 17.6 MiB | `native/win/arm64` |
-| [termscp-v1.2.2-aarch64-unknown-linux-musl.tar.gz](https://github.com/veeso/termscp/releases/download/v1.2.2/termscp-v1.2.2-aarch64-unknown-linux-musl.tar.gz) | 23.0 MiB | `native/linux/arm64/musl` |
-| [termscp-v1.2.2-x86_64-apple-darwin.tar.gz](https://github.com/veeso/termscp/releases/download/v1.2.2/termscp-v1.2.2-x86_64-apple-darwin.tar.gz) | 16.1 MiB | `native/darwin/x64` |
-| [termscp-v1.2.2-x86_64-pc-windows-msvc.zip](https://github.com/veeso/termscp/releases/download/v1.2.2/termscp-v1.2.2-x86_64-pc-windows-msvc.zip) | 18.7 MiB | `native/win/x64` |
-| [termscp-v1.2.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/veeso/termscp/releases/download/v1.2.2/termscp-v1.2.2-x86_64-unknown-linux-musl.tar.gz) | 24.1 MiB | `native/linux/x64/musl` |
-| [termscp.1.2.2.nupkg](https://github.com/veeso/termscp/releases/download/v1.2.2/termscp.1.2.2.nupkg) | 4.0 KiB | `other` |
-| [termscp_1.2.2-1_amd64.deb](https://github.com/veeso/termscp/releases/download/v1.2.2/termscp_1.2.2-1_amd64.deb) | 15.8 MiB | `runtime/deb/amd64` |
-| [termscp_1.2.2-1_arm64.deb](https://github.com/veeso/termscp/releases/download/v1.2.2/termscp_1.2.2-1_arm64.deb) | 14.7 MiB | `runtime/deb/arm64` |
+| [termscp-v1.2.3-aarch64-apple-darwin.tar.gz](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-aarch64-apple-darwin.tar.gz) | 17.5 MiB | `native/darwin/arm64` |
+| [termscp-v1.2.3-aarch64-pc-windows-msvc.zip](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-aarch64-pc-windows-msvc.zip) | 18.0 MiB | `native/win/arm64` |
+| [termscp-v1.2.3-aarch64-unknown-linux-musl.tar.gz](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-aarch64-unknown-linux-musl.tar.gz) | 23.4 MiB | `native/linux/arm64/musl` |
+| [termscp-v1.2.3-x86_64-apple-darwin.tar.gz](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-x86_64-apple-darwin.tar.gz) | 16.5 MiB | `native/darwin/x64` |
+| [termscp-v1.2.3-x86_64-pc-windows-msvc.zip](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-x86_64-pc-windows-msvc.zip) | 19.2 MiB | `native/win/x64` |
+| [termscp-v1.2.3-x86_64-unknown-linux-musl.tar.gz](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-x86_64-unknown-linux-musl.tar.gz) | 24.5 MiB | `native/linux/x64/musl` |
+| [termscp.1.2.3.nupkg](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp.1.2.3.nupkg) | 4.0 KiB | `other` |
+| [termscp_1.2.3-1_amd64.deb](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp_1.2.3-1_amd64.deb) | 16.1 MiB | `runtime/deb/amd64` |
+| [termscp_1.2.3-1_arm64.deb](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp_1.2.3-1_arm64.deb) | 14.9 MiB | `runtime/deb/arm64` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for termscp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:42:46Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:53:48Z._
