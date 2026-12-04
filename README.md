@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,176 · **Forks**: 89 · **Open issues**: 268 · **Contributors**: 24
+- **Stars**: 3,177 · **Forks**: 89 · **Open issues**: 269 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 178 · **Open PRs**: 0 · **Closed issues**: 261 · **Open issues**: 7 · **Commits**: 1496
+- **Releases**: 46 · **Merged PRs**: 178 · **Open PRs**: 0 · **Closed issues**: 261 · **Open issues**: 8 · **Commits**: 1496
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 3 | 0 | 4 | 1 | 4 |
-| last60d | 2026-10-03 | 3 | 8 | 0 | 9 | 3 | 26 |
-| 90d | 2026-09-03 | 4 | 9 | 0 | 9 | 5 | 27 |
-| last180d | 2026-06-05 | 6 | 25 | 0 | 15 | 6 | 45 |
-| 360d | 2025-12-07 | 8 | 44 | 0 | 41 | 6 | 186 |
-| last720d | 2024-12-12 | 11 | 56 | 0 | 79 | 7 | 239 |
+| 30d | 2026-11-04 | 1 | 3 | 0 | 4 | 2 | 4 |
+| last60d | 2026-10-05 | 3 | 8 | 0 | 9 | 4 | 26 |
+| 90d | 2026-09-05 | 3 | 9 | 0 | 9 | 6 | 27 |
+| last180d | 2026-06-07 | 6 | 23 | 0 | 15 | 7 | 45 |
+| 360d | 2025-12-09 | 8 | 44 | 0 | 41 | 7 | 186 |
+| last720d | 2024-12-14 | 11 | 56 | 0 | 78 | 8 | 239 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for termscp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:34:17Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:41:35Z._
