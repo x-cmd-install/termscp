@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 18341417,
       "digest": "sha256:089ccd75d82a68f981316f66b62c0f241488e025b01737114b2e3d251193206c",
-      "download_count": 196,
+      "download_count": 206,
       "created_at": "2026-11-28T15:16:43Z",
       "updated_at": "2026-11-28T15:16:44Z",
       "browser_download_url": "https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 18907534,
       "digest": "sha256:8f74a77862b5bd4aa95b986ba0056be42c3b9b0e9aed64280920b2bfc1bc990b",
-      "download_count": 69,
+      "download_count": 76,
       "created_at": "2026-11-28T15:16:43Z",
       "updated_at": "2026-11-28T15:16:44Z",
       "browser_download_url": "https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-aarch64-pc-windows-msvc.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 24517205,
       "digest": "sha256:7863bf6213c3e3f38b379012c98179a220c94a929dfcae684885b21788905f1c",
-      "download_count": 36,
+      "download_count": 39,
       "created_at": "2026-11-28T15:16:43Z",
       "updated_at": "2026-11-28T15:16:44Z",
       "browser_download_url": "https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-aarch64-unknown-linux-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17287013,
       "digest": "sha256:51b2681c0dbba0735cd4f409fbed5a9f419803652aa2957cf169c18449b2bde0",
-      "download_count": 42,
+      "download_count": 47,
       "created_at": "2026-11-28T15:16:43Z",
       "updated_at": "2026-11-28T15:16:44Z",
       "browser_download_url": "https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-x86_64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 20098939,
       "digest": "sha256:1e9b22ab4f64c7c7e8871a8b0843020ef25c3f7f564f7afd50c1d352000cf763",
-      "download_count": 428,
+      "download_count": 461,
       "created_at": "2026-11-28T15:16:43Z",
       "updated_at": "2026-11-28T15:16:44Z",
       "browser_download_url": "https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-x86_64-pc-windows-msvc.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 25733177,
       "digest": "sha256:aa8c2c4d2027d35df61ec48dccb7f786475c798890226c2e62700769c8d6586c",
-      "download_count": 229,
+      "download_count": 238,
       "created_at": "2026-11-28T15:16:45Z",
       "updated_at": "2026-11-28T15:16:46Z",
       "browser_download_url": "https://github.com/veeso/termscp/releases/download/v1.2.3/termscp-v1.2.3-x86_64-unknown-linux-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 16886788,
       "digest": "sha256:ea2657a65bf05a0298da25b6b1cf2f2bdae09675b687eec26daed193b6f91e0e",
-      "download_count": 99,
+      "download_count": 112,
       "created_at": "2026-11-28T15:16:45Z",
       "updated_at": "2026-11-28T15:16:46Z",
       "browser_download_url": "https://github.com/veeso/termscp/releases/download/v1.2.3/termscp_1.2.3-1_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 15600164,
       "digest": "sha256:44b5cf956b8d8760f8d2ab7b6c78662126a939062312ad7f431ee9fd06d054cc",
-      "download_count": 23,
+      "download_count": 24,
       "created_at": "2026-11-28T15:16:45Z",
       "updated_at": "2026-11-28T15:16:46Z",
       "browser_download_url": "https://github.com/veeso/termscp/releases/download/v1.2.3/termscp_1.2.3-1_arm64.deb"
