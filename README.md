@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,195 · **Forks**: 90 · **Open issues**: 269 · **Contributors**: 24
+- **Stars**: 3,197 · **Forks**: 90 · **Open issues**: 269 · **Contributors**: 24
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 3 | 0 | 3 | 1 | 4 |
-| last60d | 2026-10-21 | 2 | 5 | 0 | 7 | 3 | 10 |
-| 90d | 2026-09-21 | 3 | 8 | 0 | 9 | 6 | 26 |
-| last180d | 2026-06-23 | 4 | 16 | 0 | 13 | 7 | 44 |
-| 360d | 2025-12-25 | 7 | 44 | 0 | 39 | 7 | 184 |
-| last720d | 2024-12-30 | 11 | 56 | 0 | 74 | 8 | 238 |
+| 30d | 2026-11-21 | 1 | 3 | 0 | 3 | 1 | 4 |
+| last60d | 2026-10-22 | 2 | 5 | 0 | 7 | 3 | 9 |
+| 90d | 2026-09-22 | 3 | 8 | 0 | 9 | 6 | 26 |
+| last180d | 2026-06-24 | 4 | 16 | 0 | 13 | 7 | 44 |
+| 360d | 2025-12-26 | 7 | 44 | 0 | 39 | 7 | 184 |
+| last720d | 2024-12-31 | 11 | 56 | 0 | 74 | 8 | 238 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for termscp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:42:28Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:06:41Z._
