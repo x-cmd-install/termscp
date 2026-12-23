@@ -3,25 +3,41 @@
   srcname: termscp
   binname: termscp
   visiblename: termscp
-  version: 1.2.1
-  origversion: 1.2.1-2
-  status: outdated
+  version: 1.2.3
+  origversion: 1.2.3-1
+  status: newest
   summary: A feature rich terminal UI file transfer and explorer
   licenses:
     - MIT
 - repo: chocolatey
   binname: termscp
   visiblename: termSCP
-  version: 1.2.2
+  version: 1.2.3
   origversion: null
   status: newest
   summary: A feature rich terminal UI file transfer and explorer with support for SCP/SFTP/FTP/Kube/WebDAV/S3
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: termscp
+  binnames:
+    - termscp
+    - termscp-debuginfo
+    - termscp-debugsource
+  visiblename: termscp
+  version: 1.2.3
+  origversion: 1.2.3-1.2
+  status: newest
+  summary: Feature rich terminal UI file transfer and explorer
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: freebsd
   srcname: ftp/termscp
   binname: termscp
   visiblename: ftp/termscp
   version: 0.10.0
-  origversion: 0.10.0_35
+  origversion: 0.10.0_36
   status: outdated
   summary: TUI file transfer and explorer with support for SCP/SFTP/FTP/S3
   maintainers:
@@ -31,7 +47,7 @@
 - repo: homebrew
   srcname: termscp
   visiblename: termscp
-  version: 1.2.2
+  version: 1.2.3
   origversion: null
   status: newest
   summary: Feature rich terminal file transfer and explorer
@@ -46,7 +62,7 @@
   srcname: sysutils/termscp
   binname: termscp
   visiblename: termscp
-  version: 1.2.2
+  version: 1.2.3
   origversion: null
   status: newest
   summary: A feature rich terminal file transfer
@@ -61,9 +77,9 @@
   srcname: termscp
   binname: termscp
   visiblename: termscp
-  version: 1.2.1
-  origversion: 1.2.1-2
-  status: outdated
+  version: 1.2.3
+  origversion: 1.2.3-1
+  status: newest
   summary: A feature rich terminal UI file transfer and explorer
   licenses:
     - MIT
@@ -72,9 +88,9 @@
   srcname: termscp
   binname: termscp
   visiblename: termscp
-  version: 1.2.1
-  origversion: 1.2.1-2
-  status: outdated
+  version: 1.2.3
+  origversion: 1.2.3-1
+  status: newest
   summary: A feature rich terminal UI file transfer and explorer
   licenses:
     - MIT
@@ -83,9 +99,9 @@
   srcname: termscp
   binname: termscp
   visiblename: termscp
-  version: 1.2.1
-  origversion: 1.2.1-2
-  status: outdated
+  version: 1.2.3
+  origversion: 1.2.3-1
+  status: newest
   summary: A feature rich terminal UI file transfer and explorer
   licenses:
     - MIT
@@ -147,43 +163,28 @@
     - gutyina.gergo.2@gmail.com
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: termscp
   visiblename: termscp
   version: 1.2.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB
   maintainers:
     - mail@fabian-affolter.ch
     - gutyina.gergo.2@gmail.com
   licenses:
     - MIT
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
+- repo: nix_unstable
   srcname: termscp
-  binnames:
-    - termscp
-    - termscp-debuginfo
-    - termscp-debugsource
   visiblename: termscp
-  version: 1.2.0
-  origversion: 1.2.0-1.1
+  version: 1.2.2
+  origversion: null
   status: outdated
-  summary: Feature rich terminal UI file transfer and explorer
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: termscp
-  binname: termscp
-  visiblename: termscp
-  version: 1.2.1
-  origversion: 1.2.1-1
-  status: outdated
-  summary: A feature rich terminal UI file transfer and explorer
+  summary: Terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB
+  maintainers:
+    - mail@fabian-affolter.ch
+    - gutyina.gergo.2@gmail.com
   licenses:
     - MIT
 - repo: pkgsrc_2026_2
@@ -216,7 +217,7 @@
   visiblename: net/termscp
   version: 1.2.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Feature rich TUI file transfer and explorer
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -226,7 +227,7 @@
   subrepo: main
   binname: termscp
   visiblename: termscp
-  version: 1.2.2
+  version: 1.2.3
   origversion: null
   status: newest
   licenses:
