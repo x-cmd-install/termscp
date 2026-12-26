@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,203 · **Forks**: 90 · **Open issues**: 270 · **Contributors**: 24
+- **Stars**: 3,205 · **Forks**: 89 · **Open issues**: 270 · **Contributors**: 24
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 3 | 0 | 1 | 2 | 4 |
-| last60d | 2026-10-26 | 2 | 4 | 0 | 5 | 3 | 9 |
-| 90d | 2026-09-26 | 3 | 8 | 0 | 9 | 7 | 26 |
-| last180d | 2026-06-28 | 4 | 16 | 0 | 13 | 8 | 44 |
-| 360d | 2025-12-30 | 7 | 44 | 0 | 39 | 8 | 184 |
-| last720d | 2025-01-04 | 11 | 56 | 0 | 74 | 9 | 238 |
+| 30d | 2026-11-26 | 1 | 3 | 0 | 1 | 2 | 4 |
+| last60d | 2026-10-27 | 2 | 4 | 0 | 5 | 3 | 9 |
+| 90d | 2026-09-27 | 3 | 8 | 0 | 9 | 7 | 26 |
+| last180d | 2026-06-29 | 4 | 16 | 0 | 13 | 8 | 44 |
+| 360d | 2025-12-31 | 7 | 44 | 0 | 39 | 8 | 184 |
+| last720d | 2025-01-05 | 11 | 55 | 0 | 74 | 9 | 238 |
 
 ## Release assets
 
@@ -79,17 +79,6 @@ Lowest-scoring checks:
 | [termscp_1.2.3-1_amd64.deb](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp_1.2.3-1_amd64.deb) | 16.1 MiB | `runtime/deb/amd64` |
 | [termscp_1.2.3-1_arm64.deb](https://github.com/veeso/termscp/releases/download/v1.2.3/termscp_1.2.3-1_arm64.deb) | 14.9 MiB | `runtime/deb/arm64` |
 
-## Distribution status
-
-Reported by **21** distros on [repology.org](https://repology.org/project/termscp). **9** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.2.3` | ✅ latest |
-| Homebrew | `1.2.3` | ✅ latest |
-| Nix unstable | `1.2.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.2.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for termscp lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `termscp` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -99,4 +88,4 @@ Install metadata for termscp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:45:50Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:28:21Z._
