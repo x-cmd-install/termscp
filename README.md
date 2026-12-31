@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-31 | 2 | 4 | 0 | 4 | 3 | 4 |
-| 90d | 2026-10-01 | 3 | 8 | 0 | 9 | 7 | 26 |
-| last180d | 2026-07-03 | 4 | 16 | 0 | 12 | 8 | 44 |
-| 360d | 2026-01-04 | 7 | 44 | 0 | 39 | 8 | 184 |
-| last720d | 2025-01-09 | 11 | 55 | 0 | 74 | 9 | 236 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-11-01 | 2 | 4 | 0 | 4 | 3 | 4 |
+| 90d | 2026-10-02 | 3 | 8 | 0 | 9 | 5 | 26 |
+| last180d | 2026-07-04 | 4 | 16 | 0 | 12 | 8 | 44 |
+| 360d | 2026-01-05 | 7 | 44 | 0 | 39 | 8 | 184 |
+| last720d | 2025-01-10 | 11 | 55 | 0 | 74 | 9 | 236 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for termscp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:04:02Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:06:44Z._
